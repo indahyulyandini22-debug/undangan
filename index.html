@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Undangan Adat Jawa</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Amiri&display=swap" rel="stylesheet">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Great+Vibes&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<img src="ornamen-kiri.png" class="ornamen kiri">
+<img src="ornamen-kanan.png" class="ornamen kanan">
+
+<!-- Musik -->
+<audio id="musik" autoplay loop>
+    <source src="gamelan.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Cover -->
+<section class="cover">
+    <div class="overlay">
+        <h3>Undangan Pernikahan</h3>
+        <h1>Putra & Putri</h1>
+        <p>Adat Jawa</p>
+        <button onclick="bukaUndangan()">Buka Undangan</button>
+    </div>
+
+</section>
+
+<!-- Isi Undangan -->
+<section class="isi hidden" id="isi">
+    <img src="batik-bg.jpg" class="ornamen">
+    
+<div class="foto-utama">
+        <img src="foto1.jpg" alt="Foto Pengantin">
+    </div>
+
+    <h2>Assalamu’alaikum Wr. Wb.</h2>
+
+    <p>
+        Dengan memohon rahmat dan ridho Allah SWT,
+        kami bermaksud menyelenggarakan pernikahan putra-putri kami:
+    </p>
+     <p class="tamu">
+        Kepada Yth:<br>
+        <span id="namaTamu"></span></p>
+
+    <h1 class="nama">Putra Pratama</h1>
+    <p>Putra dari Bapak ... & Ibu ...</p>
+
+    <h1 class="nama">&</h1>
+
+    <h1 class="nama">Putri Sekar Ayu</h1>
+    <p>Putri dari Bapak ... & Ibu ...</p>
+
+    <div class="acara">
+        <h2>Akad Nikah</h2>
+        <p>Sabtu, 12 Oktober 2026</p>
+        <p>Pukul 08.00 WIB</p>
+        <p>Di Kediaman Mempelai Putri</p>
+    </div>
+
+    <div class="acara">
+        <h2>Resepsi</h2>
+        <p>Sabtu, 12 Oktober 2026</p>
+        <p>Pukul 11.00 WIB - Selesai</p>
+    </div>
+    <!-- GALERI FOTO -->
+    <h2 class="galeri-title">Galeri Kami</h2>
+    <div class="galeri">
+        <img src="foto1.jpg">
+        <img src="foto2.jpg">
+        <img src="foto3.jpg">
+    </div>
+
+<!-- AYAT AR-RUM -->
+<div class="ayat">
+    <p class="arab">
+        وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُمْ مِنْ أَنْفُسِكُمْ أَزْوَاجًا
+        لِتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُمْ مَوَدَّةً وَرَحْمَةً
+        ۚ إِنَّ فِي ذَٰلِكَ لَآيَاتٍ لِقَوْمٍ يَتَفَكَّرُونَ
+    </p>
+<div class="rsvp">
+    <h2>Buku Tamu & RSVP</h2>
+
+    <form id="rsvpForm">
+        <input type="text" id="nama" placeholder="Nama Anda" required>
+        <select id="kehadiran">
+            <option value="">Konfirmasi Kehadiran</option>
+            <option value="Hadir">Hadir</option>
+            <option value="Tidak Hadir">Tidak Hadir</option>
+        </select>
+        <textarea id="pesan" placeholder="Ucapan & Doa"></textarea>
+        <button type="submit">Kirim</button>
+    </form>
+
+    <div id="daftarTamu"></div>
+</div>
+<div class="amplop">
+    <h2>Amplop Digital</h2>
+    <p>Doa restu Anda merupakan hadiah terindah.</p>
+
+    <div class="rekening">
+        <p><strong>Bank BCA</strong></p>
+        <p>1234567890</p>
+        <p>a.n Putra Pratama</p>
+        <button onclick="salinRek()">Salin Rekening</button>
+    </div>
+</div>
+
+    <p class="arti">
+        “Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu
+        pasangan hidup dari jenismu sendiri, agar kamu merasa tenteram kepadanya,
+        dan Dia menjadikan di antaramu rasa kasih dan sayang.”
+    </p>
+<div class="divider"></div>
+
+    <span class="sumber">QS. Ar-Rum : 21</span>
+</div>
+
+<!--count down-->
+
+<div class="countdown">
+    <h2>Menuju Hari Bahagia</h2>
+    <div class="time">
+        <div><span id="hari"></span><small>Hari</small></div>
+        <div><span id="jam"></span><small>Jam</small></div>
+        <div><span id="menit"></span><small>Menit</small></div>
+        <div><span id="detik"></span><small>Detik</small></div>
+    </div>
+</div>
+<!--maps-->
+<a class="maps" href="https://maps.google.com" target="_blank">
+    📍 Lihat Lokasi Acara
+</a>
+<!--kata kata-->
+<p class="filosofi">
+    “Sangkan paraning dumadi, manunggaling rasa,
+    mugi dados kulawarga sakinah, mawaddah, warahmah.”
+</p>
+
+    <p class="penutup">
+        Merupakan suatu kehormatan dan kebahagiaan bagi kami
+        apabila Bapak/Ibu/Saudara/i berkenan hadir.
+    </p>
+
+    <h3 class="salam">Wassalamu’alaikum Wr. Wb.</h3>
+    <footer class="footer">
+    <p>Putra & Putri</p>
+    <small>Terima kasih atas doa dan restu Anda</small>
+</footer>
+
+</section>
+<div id="lightbox" class="lightbox" onclick="this.style.display='none'">
+    <img id="lightbox-img">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
